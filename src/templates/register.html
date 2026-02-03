@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>REGISTER</h1>
+
+<form style="text-align: center;" action="{{ url_for('register_submit') }}" method="post">
+
+    <label>Nombre</label><br>
+    <input type="text" name="nombre"><br><br>
+
+    <label>Email</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Password</label><br>
+    <input type="password" name="password"><br><br>
+
+    <button type="submit">Entrar</button>
+
+</form>
+
+<p style="text-align: center;"><a href="{{ url_for('login') }}">Ya tengo cuenta</a></p>
+
+{% endblock %}

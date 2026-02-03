@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>DASHBOARD</h1>
+<p>Bienvenido/a <strong>{{ name }}</strong></p>
+
+<p><a href="{{ url_for('logout') }}">Logout</a></p>
+
+{% endblock %}
